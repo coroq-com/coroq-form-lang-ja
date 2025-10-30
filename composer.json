@@ -1,0 +1,30 @@
+{
+    "name": "coroq/form-lang-ja",
+    "type": "library",
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Coroq\\Form\\Lang\\Ja\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ozawa Masayuki",
+            "email": "ozawa@coroq.com"
+        }
+    ],
+    "require": {},
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/ozami/coroq-form.git"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "coroq/form": "3.0.0-alpha6"
+    }
+}
