@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "507499d97f8cd8f97ef9af264a933d21",
+    "content-hash": "1de9df9660560bafbbad9da912b6169e",
     "packages": [
         {
             "name": "coroq/form",
-            "version": "3.0.0-alpha6",
+            "version": "3.0.0-alpha7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ozami/coroq-form.git",
-                "reference": "2a821af352b58b595eb10a7c3e8a654a38808a85"
+                "reference": "012d39c87c6473d74aabd0fdb48864dfd8ea359f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ozami/coroq-form/zipball/2a821af352b58b595eb10a7c3e8a654a38808a85",
-                "reference": "2a821af352b58b595eb10a7c3e8a654a38808a85",
+                "url": "https://api.github.com/repos/ozami/coroq-form/zipball/012d39c87c6473d74aabd0fdb48864dfd8ea359f",
+                "reference": "012d39c87c6473d74aabd0fdb48864dfd8ea359f",
                 "shasum": ""
             },
             "require": {
@@ -57,10 +57,10 @@
                 }
             ],
             "support": {
-                "source": "https://github.com/ozami/coroq-form/tree/3.0.0-alpha6",
+                "source": "https://github.com/ozami/coroq-form/tree/3.0.0-alpha7",
                 "issues": "https://github.com/ozami/coroq-form/issues"
             },
-            "time": "2025-10-29T16:17:09+00:00"
+            "time": "2025-10-30T13:07:01+00:00"
         }
     ],
     "packages-dev": [
