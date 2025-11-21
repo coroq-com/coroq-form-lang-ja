@@ -15,7 +15,7 @@ composer require coroq/form-lang-ja
 ```
 
 Requires:
-- PHP >= 8.0
+- PHP ^8.0
 - coroq/form ^3.0
 
 ## Quick Start
